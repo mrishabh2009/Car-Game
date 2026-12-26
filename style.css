@@ -1,518 +1,65 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2909
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;}
-{\colortbl;\red255\green255\blue255;\red255\green255\blue255;}
-{\*\expandedcolortbl;;\cssrgb\c100000\c100000\c100000;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\deftab720
-\pard\pardeftab720\partightenfactor0
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
 
-\f0\fs26 \cf2 \expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 \
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');\
-\
-:root \{\
-  --bg: #101512;\
-  --panel: #191f1b;\
-  --panel2: #202823;\
-  --border: #303a33;\
-  --text: #f0f4ee;\
-  --muted: #87938a;\
-  --accent: #d9ff63;\
-\}\
-\
-* \{\
-  margin: 0;\
-  padding: 0;\
-  box-sizing: border-box;\
-\}\
-\
-body \{\
-  background: var(--bg);\
-  color: var(--text);\
-  font-family: 'DM Sans', sans-serif;\
-  min-height: 100vh;\
-\}\
-\
-button \{\
-  font: inherit;\
-  cursor: pointer;\
-\}\
-\
-.app \{\
-  width: min(1100px, 94%);\
-  margin: auto;\
-  padding: 24px 0 35px;\
-\}\
-\
-.topbar \{\
-  display: flex;\
-  justify-content: space-between;\
-  align-items: center;\
-  padding-bottom: 24px;\
-  border-bottom: 1px solid var(--border);\
-\}\
-\
-.brand \{\
-  text-decoration: none;\
-  color: var(--text);\
-  display: flex;\
-  align-items: center;\
-  gap: 10px;\
-  font-family: 'Space Grotesk', sans-serif;\
-  font-weight: 800;\
-  font-size: 21px;\
-  letter-spacing: -1px;\
-\}\
-\
-.brand-icon \{\
-  background: var(--accent);\
-  color: #101512;\
-  width: 34px;\
-  height: 34px;\
-  display: grid;\
-  place-items: center;\
-  border-radius: 9px;\
-\}\
-\
-.brand-dot \{\
-  color: var(--accent);\
-\}\
-\
-.top-right \{\
-  display: flex;\
-  align-items: center;\
-  gap: 9px;\
-  color: var(--muted);\
-  font-size: 10px;\
-  letter-spacing: 1.5px;\
-  font-weight: 700;\
-\}\
-\
-.live-dot, .objective-dot \{\
-  width: 7px;\
-  height: 7px;\
-  border-radius: 50%;\
-  background: var(--accent);\
-  box-shadow: 0 0 10px #d9ff6380;\
-\}\
-\
-.heading \{\
-  display: flex;\
-  justify-content: space-between;\
-  align-items: end;\
-  padding: 32px 0 24px;\
-\}\
-\
-.eyebrow \{\
-  color: var(--accent);\
-  font-size: 10px;\
-  font-weight: 800;\
-  letter-spacing: 2px;\
-  margin-bottom: 10px;\
-\}\
-\
-h1 \{\
-  font-family: 'Space Grotesk', sans-serif;\
-  font-size: clamp(30px, 5vw, 49px);\
-  letter-spacing: -2px;\
-  line-height: 1.1;\
-\}\
-\
-h1 span \{\
-  color: var(--accent);\
-\}\
-\
-.heading p \{\
-  color: var(--muted);\
-  font-size: 13px;\
-  margin-top: 9px;\
-\}\
-\
-.level-indicator \{\
-  text-align: right;\
-\}\
-\
-.level-indicator span \{\
-  display: block;\
-  font-size: 10px;\
-  color: var(--muted);\
-  letter-spacing: 2px;\
-  font-weight: 700;\
-\}\
-\
-.level-indicator strong \{\
-  font-family: 'Space Grotesk';\
-  font-size: 36px;\
-\}\
-\
-.stats \{\
-  display: grid;\
-  grid-template-columns: repeat(4, 1fr);\
-  gap: 10px;\
-  margin-bottom: 15px;\
-\}\
-\
-.stat \{\
-  padding: 13px 16px;\
-  background: var(--panel);\
-  border: 1px solid var(--border);\
-  border-radius: 10px;\
-\}\
-\
-.stat span \{\
-  color: var(--muted);\
-  font-size: 9px;\
-  letter-spacing: 1.5px;\
-  font-weight: 700;\
-  display: block;\
-  margin-bottom: 5px;\
-\}\
-\
-.stat strong \{\
-  font-family: 'Space Grotesk';\
-  font-size: 21px;\
-  font-weight: 700;\
-  font-variant-numeric: tabular-nums;\
-\}\
-\
-.game-section \{\
-  background: var(--panel);\
-  border: 1px solid var(--border);\
-  border-radius: 14px;\
-  overflow: hidden;\
-\}\
-\
-.game-toolbar \{\
-  min-height: 43px;\
-  display: flex;\
-  justify-content: space-between;\
-  align-items: center;\
-  padding: 0 16px;\
-  gap: 10px;\
-  flex-wrap: wrap;\
-\}\
-\
-.location, .objective \{\
-  font-size: 9px;\
-  font-weight: 800;\
-  letter-spacing: 1.2px;\
-  color: var(--muted);\
-  display: flex;\
-  align-items: center;\
-  gap: 8px;\
-\}\
-\
-.location-icon \{\
-  color: var(--accent);\
-  font-size: 14px;\
-\}\
-\
-.objective \{\
-  color: var(--accent);\
-\}\
-\
-.game-container \{\
-  position: relative;\
-  width: 100%;\
-  background: #414a45;\
-  overflow: hidden;\
-\}\
-\
-canvas \{\
-  display: block;\
-  width: 100%;\
-  height: auto;\
-  aspect-ratio: 10 / 7;\
-  touch-action: none;\
-\}\
-\
-.game-overlay \{\
-  position: absolute;\
-  inset: 0;\
-  z-index: 2;\
-  display: flex;\
-  justify-content: center;\
-  align-items: center;\
-  background: #090f0dcc;\
-  backdrop-filter: blur(5px);\
-  padding: 15px;\
-\}\
-\
-.overlay-card \{\
-  width: min(350px, 95%);\
-  padding: 27px;\
-  background: #1a211c;\
-  border: 1px solid #465044;\
-  border-radius: 16px;\
-  text-align: center;\
-  box-shadow: 0 15px 60px #0008;\
-\}\
-\
-.overlay-icon \{\
-  font-size: 40px;\
-  margin-bottom: 12px;\
-\}\
-\
-.overlay-card h2 \{\
-  font-family: 'Space Grotesk';\
-  font-size: 26px;\
-  margin-bottom: 10px;\
-\}\
-\
-.overlay-card p \{\
-  color: #a4b0a6;\
-  font-size: 12px;\
-  line-height: 1.7;\
-\}\
-\
-.primary-button \{\
-  background: var(--accent);\
-  color: #101512;\
-  border: 0;\
-  border-radius: 8px;\
-  padding: 13px 18px;\
-  width: 100%;\
-  margin-top: 22px;\
-  font-size: 11px;\
-  font-weight: 900;\
-  letter-spacing: 1px;\
-  transition: .2s;\
-\}\
-\
-.primary-button:hover \{\
-  background: white;\
-  transform: translateY(-2px);\
-\}\
-\
-.primary-button span \{\
-  margin-left: 8px;\
-\}\
-\
-.overlay-tip \{\
-  font-size: 8px;\
-  color: #819086;\
-  letter-spacing: 1.2px;\
-  margin-top: 17px;\
-\}\
-\
-.game-footer \{\
-  display: flex;\
-  gap: 20px;\
-  flex-wrap: wrap;\
-  padding: 12px 16px;\
-  color: var(--muted);\
-  font-size: 9px;\
-  font-weight: 700;\
-  letter-spacing: .7px;\
-\}\
-\
-.game-footer span \{\
-  display: flex;\
-  align-items: center;\
-  gap: 7px;\
-\}\
-\
-.game-footer i \{\
-  width: 7px;\
-  height: 7px;\
-  display: inline-block;\
-  border-radius: 2px;\
-\}\
-\
-.legend-yellow \{ background: #f6d65e; \}\
-.legend-white \{ background: #e5e9df; \}\
-.legend-orange \{ background: #f18b46; \}\
-\
-.bottom-section \{\
-  padding-top: 28px;\
-\}\
-\
-.controls-info \{\
-  display: flex;\
-  align-items: center;\
-  justify-content: space-between;\
-\}\
-\
-.controls-info h3 \{\
-  font-family: 'Space Grotesk';\
-  font-size: 17px;\
-\}\
-\
-.controls-info p \{\
-  color: var(--muted);\
-  font-size: 11px;\
-  margin-top: 4px;\
-\}\
-\
-.reset-button \{\
-  background: var(--panel);\
-  border: 1px solid var(--border);\
-  color: var(--text);\
-  padding: 10px 15px;\
-  border-radius: 8px;\
-  font-size: 10px;\
-  font-weight: 800;\
-\}\
-\
-.reset-button:hover \{\
-  border-color: var(--accent);\
-  color: var(--accent);\
-\}\
-\
-.control-layout \{\
-  display: flex;\
-  justify-content: space-between;\
-  align-items: center;\
-  gap: 20px;\
-  background: var(--panel);\
-  border: 1px solid var(--border);\
-  padding: 20px;\
-  margin-top: 16px;\
-  border-radius: 12px;\
-\}\
-\
-.keyboard-controls \{\
-  display: flex;\
-  flex-direction: column;\
-  gap: 6px;\
-\}\
-\
-.key-row \{\
-  display: flex;\
-  justify-content: center;\
-  gap: 6px;\
-\}\
-\
-.key \{\
-  height: 34px;\
-  width: 37px;\
-  display: grid;\
-  place-items: center;\
-  background: #2a332c;\
-  border: 1px solid #48544a;\
-  border-bottom-width: 3px;\
-  border-radius: 6px;\
-  font-weight: 800;\
-  font-size: 11px;\
-  color: var(--text);\
-\}\
-\
-.key.active \{\
-  background: var(--accent);\
-  color: #111;\
-\}\
-\
-.key-caption \{\
-  color: var(--muted);\
-  font-size: 8px;\
-  text-align: center;\
-  letter-spacing: 1px;\
-  margin-top: 4px;\
-\}\
-\
-.drive-controls \{\
-  display: flex;\
-  align-items: center;\
-  gap: 8px;\
-\}\
-\
-.drive-button \{\
-  width: 48px;\
-  height: 48px;\
-  border-radius: 10px;\
-  border: 1px solid var(--border);\
-  background: #29322c;\
-  color: white;\
-  font-size: 21px;\
-  font-weight: 800;\
-  display: flex;\
-  flex-direction: column;\
-  align-items: center;\
-  justify-content: center;\
-  user-select: none;\
-  touch-action: none;\
-\}\
-\
-.drive-button:active, .drive-button.active \{\
-  background: var(--accent);\
-  color: #101512;\
-\}\
-\
-.drive-button small \{\
-  font-size: 7px;\
-  letter-spacing: .5px;\
-  margin-top: 2px;\
-\}\
-\
-.reverse, .brake \{\
-  width: 57px;\
-  font-size: 17px;\
-\}\
-\
-.brake \{\
-  color: #ff8e7c;\
-\}\
-\
-.tip-box \{\
-  margin-top: 13px;\
-  padding: 14px;\
-  background: #d9ff630b;\
-  border: 1px solid #d9ff6326;\
-  border-radius: 9px;\
-  display: flex;\
-  gap: 10px;\
-  align-items: center;\
-\}\
-\
-.tip-box span \{\
-  color: var(--accent);\
-\}\
-\
-.tip-box p \{\
-  color: #9daa9e;\
-  font-size: 11px;\
-  line-height: 1.6;\
-\}\
-\
-.tip-box strong \{\
-  color: var(--text);\
-\}\
-\
-.footer \{\
-  border-top: 1px solid var(--border);\
-  padding-top: 19px;\
-  margin-top: 28px;\
-  display: flex;\
-  justify-content: space-between;\
-  color: #657169;\
-  font-size: 9px;\
-  letter-spacing: 1.3px;\
-  font-weight: 700;\
-\}\
-\
-@media(max-width:600px) \{\
-  .app \{ width: 94%; padding-top: 16px; \}\
-  .heading \{ padding: 25px 0 18px; \}\
-  .heading p \{ max-width: 230px; font-size: 11px; \}\
-  .stats \{ gap: 6px; \}\
-  .stat \{ padding: 10px 8px; \}\
-  .stat span \{ font-size: 8px; letter-spacing: .6px; \}\
-  .stat strong \{ font-size: 17px; \}\
-  .game-toolbar \{ padding: 10px; \}\
-  .location, .objective \{ font-size: 8px; \}\
-  .game-footer \{ gap: 12px; font-size: 8px; \}\
-  .control-layout \{ flex-direction: column; gap: 20px; \}\
-  .keyboard-controls \{ display: none; \}\
-  .drive-controls \{ width: 100%; justify-content: center; flex-wrap: wrap; \}\
-  .drive-button \{ width: 48px; height: 48px; \}\
-  .reverse, .brake \{ width: 60px; \}\
-  .overlay-card \{ padding: 20px; \}\
-  .footer \{ font-size: 8px; \}\
-\}\
-\
-@media(max-width:360px) \{\
-  .drive-controls \{ gap: 5px; \}\
-  .drive-button \{ width: 43px; \}\
-  .reverse, .brake \{ width: 54px; \}\
-\}\
-}
+:root{color-scheme:dark;--bg:#101512;--panel:#191f1b;--panel2:#202923;--line:#303b33;--text:#f0f4ee;--muted:#89958c;--lime:#d9ff63;--orange:#ef8747}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg)}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263329 0%,var(--bg) 55%);color:var(--text);font-family:'DM Sans',Arial,sans-serif}
+button{font:inherit}
+.app{width:min(1120px,92%);margin:0 auto;padding:28px 0 34px}
+.topbar{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{display:flex;gap:10px;align-items:center;color:var(--text);text-decoration:none;font:700 20px 'Space Grotesk',sans-serif;letter-spacing:1px}
+.brand-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--lime);color:#172016;font-weight:800}
+.accent{color:var(--lime)}
+.online{display:flex;align-items:center;gap:8px;color:#aeb9af;font-size:10px;font-weight:800;letter-spacing:1.3px}
+.online i,.objective i{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px #d9ff6380}
+.intro{display:flex;align-items:center;justify-content:space-between;padding:35px 0 24px}
+.eyebrow{margin:0 0 9px;color:var(--lime);font-size:10px;font-weight:800;letter-spacing:1.8px}
+h1,h2,p{margin-top:0}
+h1{margin-bottom:7px;font:700 clamp(30px,5vw,48px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-1.8px}
+h1 span{color:var(--lime)}
+.subtitle,.controls-heading p{margin:0;color:var(--muted);font-size:13px}
+.level-box{display:flex;flex-direction:column;align-items:center;gap:2px;padding:11px 20px;border:1px solid var(--line);border-radius:12px;background:#ffffff06}
+.level-box span,.stat span{color:var(--muted);font-size:9px;font-weight:800;letter-spacing:1.3px}
+.level-box strong{font:700 28px 'Space Grotesk',sans-serif}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.stat{display:flex;flex-direction:column;gap:4px;padding:13px 16px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
+.stat strong{font:700 21px 'Space Grotesk',sans-serif}
+.game-panel{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--panel);box-shadow:0 20px 60px #0003}
+.game-toolbar{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;color:#b8c2b9;font-size:10px;font-weight:800;letter-spacing:1px}
+.objective{display:flex;align-items:center;gap:8px;color:#dce5da}
+.objective i{display:inline-block}
+.canvas-wrap{position:relative;width:100%;background:#48534c;line-height:0}
+canvas{display:block;width:100%;height:auto;aspect-ratio:20/13;touch-action:none}
+.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;background:#0c120fd9;backdrop-filter:blur(5px);line-height:normal}
+.overlay.hidden{display:none}
+.overlay-card{width:min(390px,100%);padding:27px 25px;text-align:center;border:1px solid #465448;border-radius:16px;background:#1b241e;box-shadow:0 18px 55px #0008}
+.overlay-icon{font-size:34px;margin-bottom:12px}
+.overlay-card h2{margin:0 0 9px;font:700 26px 'Space Grotesk',sans-serif}
+.overlay-card>p:not(.eyebrow){margin:0 auto 20px;max-width:300px;color:#aab6ac;font-size:12px;line-height:1.6}
+.primary-btn{width:100%;padding:14px 17px;border:0;border-radius:9px;background:var(--lime);color:#172016;font-size:11px;font-weight:900;letter-spacing:1px;cursor:pointer}
+.primary-btn span{float:right;font-size:17px;line-height:11px}
+.overlay-card small{display:block;margin-top:14px;color:#849187;font-size:8px;font-weight:800;letter-spacing:1px}
+.legend{display:flex;gap:23px;flex-wrap:wrap;padding:13px 16px;color:#a9b4aa;font-size:9px;font-weight:800;letter-spacing:.8px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:8px;height:8px;border-radius:2px}
+.legend .lime{background:var(--lime)}.legend .white{background:#e8e9dc}.legend .orange{background:var(--orange)}
+.controls-section{padding:30px 0 0}
+.controls-heading{display:flex;justify-content:space-between;align-items:center}
+.controls-heading h2{margin:0 0 4px;font:700 22px 'Space Grotesk',sans-serif}
+.reset-btn{padding:10px 13px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:#dce5da;font-size:10px;font-weight:800;letter-spacing:.7px;cursor:pointer}
+.controls-row{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:20px 0;padding:19px 22px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.keyboard{min-width:150px;text-align:center}
+.key-row{display:flex;justify-content:center;gap:6px;margin-bottom:6px}
+kbd{display:grid;place-items:center;width:35px;height:32px;border:1px solid #465348;border-bottom-width:3px;border-radius:6px;background:#252f28;color:var(--text);font:700 12px 'Space Grotesk',sans-serif}
+.keyboard small{display:block;margin-top:11px;color:var(--muted);font-size:8px;font-weight:800;letter-spacing:1px}
+.touch-controls{display:flex;align-items:center;gap:9px}
+.touch-controls button{display:flex;flex-direction:column;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #465348;border-radius:10px;background:#252f28;color:var(--text);font-size:22px;cursor:pointer;touch-action:none;user-select:none}
+.touch-controls button.active,.touch-controls button:active{border-color:var(--lime);background:#39472e}
+.touch-controls .small-control{width:62px;font-size:17px}
+.touch-controls small{font-size:7px;font-weight:800;letter-spacing:.5px}
+.tip{display:flex;align-items:center;gap:11px;margin:0;padding:13px 15px;border:1px solid #3b4737;border-radius:9px;background:#d9ff6309;color:#aab5aa;font-size:11px;line-height:1.6}
+.tip>span:first-child{color:var(--lime);font-size:18px}
+.tip strong{color:var(--text)}
+footer{display:flex;justify-content:space-between;margin-top:28px;padding-top:17px;border-top:1px solid var(--line);color:#718076;font-size:9px;font-weight:800;letter-spacing:1px}
+@media(max-width:650px){.app{width:94%;padding-top:17px}.intro{padding:27px 0 18px}.subtitle{max-width:240px;font-size:11px}.stats{gap:6px}.stat{padding:10px 8px}.stat strong{font-size:17px}.stat span{font-size:8px;letter-spacing:.6px}.game-toolbar{padding:11px;font-size:8px}.legend{gap:12px;font-size:8px}.controls-row{flex-direction:column;gap:18px;padding:16px}.keyboard{display:none}.touch-controls{width:100%;justify-content:center;gap:7px}.touch-controls button{width:45px;height:45px}.touch-controls .small-control{width:57px}.overlay-card{padding:20px}.overlay-card h2{font-size:22px}footer{font-size:8px}}
+@media(max-width:380px){.objective{font-size:7px}.touch-controls{gap:5px}.touch-controls button{width:41px;height:43px}.touch-controls .small-control{width:51px}.level-box{padding:8px 13px}}
