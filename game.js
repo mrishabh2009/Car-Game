@@ -27,7 +27,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
   function box(parent,x,y,z,sx,sy,sz,material,cast=true,receive=true){const m=new THREE.Mesh(boxGeo,material);m.position.set(x,y,z);m.scale.set(sx,sy,sz);m.castShadow=cast;m.receiveShadow=receive;parent.add(m);return m;}
   box(scene,0,-.35,0,54,.7,54,mats.floor,false,true);
   box(scene,0,3,-27,54,6,.7,mats.wall);box(scene,0,3,27,54,6,.7,mats.wall);box(scene,-27,3,0,.7,6,54,mats.wall);box(scene,27,3,0,.7,6,54,mats.wall);
-  for(let x=-22;x<=22;x+=11)for(let z=-22;z<=22;z+=11){if(Math.abs(x)<8&&Math.abs(z)<8)continue;box(scene,x,2.1,z,.65,4.2,.65,mats.pillar);box(scene,x,4.22,z,.85,.16,.85,mats.concrete);}
+  for(let x=-22;x<=22;x+=11)for(let z=-22;z<=22;z+=11){if((Math.abs(x)<8&&Math.abs(z)<8)||(Math.abs(z-11)<3&&(Math.abs(x-11)<3||Math.abs(x+11)<3)))continue;box(scene,x,2.1,z,.65,4.2,.65,mats.pillar);box(scene,x,4.22,z,.85,.16,.85,mats.concrete);}
   for(let z=-22;z<=22;z+=11)box(scene,0,5.7,z,53,.35,.42,mats.concrete);
   for(let x=-20;x<=20;x+=10)for(let z=-20;z<=20;z+=10){box(scene,x,5.77,z,2.2,.08,.45,mats.white,false);const lamp=new THREE.PointLight(0xffe6bb,.65,13,2);lamp.position.set(x,5.35,z);scene.add(lamp);}
   for(let x=-20;x<=20;x+=3.5){box(scene,x,.012,11,.075,.025,9.4,mats.line,false);box(scene,x,.012,-11,.075,.025,9.4,mats.line,false);}
@@ -92,7 +92,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.m
     car.userData.wheels.forEach(w=>{if(w.front)w.pivot.rotation.y=steer;w.pivot.children[0].rotation.x-=speed*dt*2.2;w.pivot.children[1].rotation.x-=speed*dt*2.2;});
     const target=levels[level],dx=position.x-target.target[0],dz=position.z-target.target[1],angleError=Math.abs(Math.atan2(Math.sin(yaw-target.angle),Math.cos(yaw-target.angle)));
     const inBay=Math.abs(dx)<.8&&Math.abs(dz)<1.25&&angleError<.22;
-    targetGlow.material.opacity=inBay?.38:.14+Math.sin(elapsed*3)*.035;
+    targetGlow.material.opacity = inBay ? .38 : .14 + Math.sin(elapsed*3)*.035;
     if(inBay&&Math.abs(speed)<.35)complete();updateStats();
   }
   const desiredCamera=new THREE.Vector3(),lookAt=new THREE.Vector3();
