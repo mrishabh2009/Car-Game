@@ -2,25 +2,25 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <meta name="theme-color" content="#101512">
-  <meta name="description" content="PARKR — a precision car parking game.">
-  <title>PARKR — Precision Parking</title>
+  <meta name="description" content="PARKR — a realistic 3D precision parking simulator.">
+  <title>PARKR — 3D Parking Simulator</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
-  <script src="./game.js" defer></script>
+  <script type="module" src="./game.js"></script>
 </head>
 <body>
   <main class="app">
     <header class="topbar">
-      <a class="brand" href="./" aria-label="PARKR home"><span class="brand-mark">P</span><span>PARKR<span class="accent">.</span></span></a>
-      <span class="online"><i></i> GAME READY</span>
+      <a class="brand" href="./" aria-label="PARKR home"><span class="brand-mark">P</span><span>PARKR<span class="accent">.</span></span><span class="edition">3D SIMULATOR</span></a>
+      <span class="online"><i></i> LIVE SESSION</span>
     </header>
 
     <section class="intro">
-      <div><p class="eyebrow">DRIVING EXPERIENCE / 001</p><h1>Precision <span>Parking.</span></h1><p class="subtitle">A little patience. A perfect park. Beat every level.</p></div>
+      <div><p class="eyebrow">DRIVING EXPERIENCE / 001</p><h1>Precision <span>Parking.</span></h1><p class="subtitle">Real wheels. Real space. Your perfect park.</p></div>
       <div class="level-box"><span>LEVEL</span><strong id="level">01</strong></div>
     </section>
 
@@ -28,31 +28,33 @@
       <div class="stat"><span>TIME</span><strong id="timer">00:00</strong></div>
       <div class="stat"><span>SCORE</span><strong id="score">1000</strong></div>
       <div class="stat"><span>HITS</span><strong id="hits">00</strong></div>
-      <div class="stat"><span>GEAR</span><strong id="gear">P</strong></div>
+      <div class="stat"><span>SPEED</span><strong><b id="speed">0</b><small> KM/H</small></strong></div>
     </section>
 
     <section class="game-panel">
-      <div class="game-toolbar"><span>◉ &nbsp; CITY PARKING LOT</span><span class="objective"><i></i> PARK INSIDE THE LIME BAY</span></div>
-      <div class="canvas-wrap">
-        <canvas id="gameCanvas" width="1000" height="650" aria-label="Top-down car parking game"></canvas>
+      <div class="game-toolbar"><span>◉ &nbsp; UNDERGROUND PARKING / LEVEL <b id="levelLabel">01</b></span><span class="objective"><i></i> PARK IN THE HIGHLIGHTED BAY</span></div>
+      <div class="canvas-wrap" id="gameViewport">
+        <div class="loading" id="loading"><span class="loader"></span><strong>PREPARING YOUR DRIVE</strong><small>LOADING 3D ENVIRONMENT</small></div>
         <div class="overlay" id="overlay">
           <div class="overlay-card">
             <div class="overlay-icon" id="overlayIcon">🚘</div>
-            <p class="eyebrow">WELCOME TO PARKR</p>
-            <h2 id="overlayTitle">Ready to park?</h2>
-            <p id="overlayText">Drive carefully, avoid the obstacles and stop neatly inside the highlighted parking bay.</p>
+            <p class="eyebrow">WELCOME TO PARKR 3D</p>
+            <h2 id="overlayTitle">Ready to drive?</h2>
+            <p id="overlayText">Take the wheel, navigate the parking garage and bring your car to a complete stop inside the highlighted bay.</p>
             <button class="primary-btn" id="overlayButton">START ENGINE <span>→</span></button>
             <small>WASD / ARROW KEYS TO DRIVE · SPACE TO BRAKE</small>
           </div>
         </div>
+        <div class="camera-tag"><span></span> CHASE CAMERA</div>
+        <div class="speedometer"><strong id="speedDial">000</strong><small>KM/H</small></div>
       </div>
-      <div class="legend"><span><i class="lime"></i> TARGET BAY</span><span><i class="white"></i> PARKING LINES</span><span><i class="orange"></i> OBSTACLES</span></div>
+      <div class="legend"><span><i class="lime"></i> TARGET BAY</span><span><i class="white"></i> PARKING LINES</span><span><i class="orange"></i> OBSTACLES</span><span><i class="blue"></i> YOUR VEHICLE</span></div>
     </section>
 
     <section class="controls-section">
-      <div class="controls-heading"><div><p class="eyebrow">TAKE CONTROL</p><h2>Vehicle controls</h2><p>Use your keyboard or the on-screen controls.</p></div><button class="reset-btn" id="resetButton">↻ &nbsp; RESTART</button></div>
+      <div class="controls-heading"><div><p class="eyebrow">TAKE CONTROL</p><h2>Vehicle controls</h2><p>Use your keyboard or on-screen controls. Smooth down before turning.</p></div><button class="reset-btn" id="resetButton">↻ &nbsp; RESTART</button></div>
       <div class="controls-row">
-        <div class="keyboard"><div class="key-row"><kbd>W</kbd></div><div class="key-row"><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div><small>KEYBOARD CONTROLS</small></div>
+        <div class="keyboard"><div class="key-row"><kbd>W</kbd></div><div class="key-row"><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div><small>DRIVE / STEER</small></div>
         <div class="touch-controls" aria-label="Touch driving controls">
           <button data-control="left" aria-label="Steer left">←</button>
           <button data-control="forward" aria-label="Accelerate">↑</button>
@@ -61,9 +63,9 @@
           <button data-control="brake" class="small-control">■<small>BRAKE</small></button>
         </div>
       </div>
-      <p class="tip"><span>✦</span><span><strong>Parking tip:</strong> Slow down before turning. Line up with the highlighted bay and come to a complete stop.</span></p>
+      <p class="tip"><span>✦</span><span><strong>Parking tip:</strong> Align your car with the bay, straighten the steering and stop completely inside the highlighted space.</span></p>
     </section>
-    <footer><span>PARKR © 2026</span><span>BUILT FOR PRECISION DRIVING</span></footer>
+    <footer><span>PARKR © 2026</span><span>3D DRIVING EXPERIENCE</span></footer>
   </main>
 </body>
 </html>
