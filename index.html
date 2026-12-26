@@ -1,156 +1,69 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.3">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; color: #ffffff; -webkit-text-stroke: #ffffff; min-height: 16.0px}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px Courier; color: #ffffff; -webkit-text-stroke: #ffffff}
-    span.s1 {font-kerning: none}
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101512">
+  <meta name="description" content="PARKR — a precision car parking game.">
+  <title>PARKR — Precision Parking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./game.js" defer></script>
 </head>
 <body>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
-<p class="p2"><span class="s1">&lt;html lang="en"&gt;</span></p>
-<p class="p2"><span class="s1">&lt;head&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="theme-color" content="#101512" /&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="A realistic car parking simulator. Drive, reverse and park your car!" /&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;PARKR — Parking Simulator&lt;/title&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link rel="stylesheet" href="style.css" /&gt;</span></p>
-<p class="p2"><span class="s1">&lt;/head&gt;</span></p>
-<p class="p2"><span class="s1">&lt;body&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;main class="app"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header class="topbar"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;a class="brand" href="#"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="brand-icon"&gt;P&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;PARKR&lt;span class="brand-dot"&gt;.&lt;/span&gt;&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/a&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="top-right"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="live-dot"&gt;&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="status-text"&gt;SIMULATOR ONLINE&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section class="heading"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="eyebrow"&gt;DRIVING EXPERIENCE / 001&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Precision &lt;span&gt;Parking.&lt;/span&gt;&lt;/h1&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Master the art of parking. One level at a time.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="level-indicator"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;LEVEL&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;strong id="level"&gt;01&lt;/strong&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section class="stats"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="stat"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;TIME&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;strong id="timer"&gt;00:00&lt;/strong&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="stat"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;SCORE&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;strong id="score"&gt;1000&lt;/strong&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="stat"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;COLLISIONS&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;strong id="collisions"&gt;00&lt;/strong&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="stat"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;GEAR&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;strong id="gear"&gt;P&lt;/strong&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section class="game-section"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="game-toolbar"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="location"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="location-icon"&gt;◉&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>CITY PARKING LOT</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="objective"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;span class="objective-dot"&gt;&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>PARK IN THE HIGHLIGHTED BAY</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="game-container"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;canvas id="gameCanvas" width="1000" height="700"&gt;&lt;/canvas&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="game-overlay" id="overlay"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="overlay-card"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="overlay-icon" id="overlayIcon"&gt;🚘&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="eyebrow"&gt;WELCOME TO PARKR&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2 id="overlayTitle"&gt;Ready to park?&lt;/h2&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p id="overlayDescription"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">              </span>Navigate through the parking lot and park perfectly inside the highlighted bay.</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button id="startButton" class="primary-button"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">              </span>START ENGINE &lt;span&gt;→&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="overlay-tip"&gt;USE WASD OR ARROW KEYS TO DRIVE&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="game-footer"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;&lt;i class="legend-yellow"&gt;&lt;/i&gt; TARGET PARKING&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;&lt;i class="legend-white"&gt;&lt;/i&gt; PARKING LINES&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;&lt;i class="legend-orange"&gt;&lt;/i&gt; OBSTACLES&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;section class="bottom-section"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="controls-info"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Vehicle controls&lt;/h3&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p&gt;Control your vehicle with precision.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button class="reset-button" id="resetButton"&gt;↻ RESTART&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="control-layout"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="keyboard-controls"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="key-row"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="key" data-key="w"&gt;W&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="key-row"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="key" data-key="a"&gt;A&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="key" data-key="s"&gt;S&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="key" data-key="d"&gt;D&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="key-caption"&gt;KEYBOARD CONTROLS&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="drive-controls"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="drive-button" data-control="left" aria-label="Steer left"&gt;←&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="drive-button" data-control="forward" aria-label="Accelerate"&gt;↑&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="drive-button" data-control="right" aria-label="Steer right"&gt;→&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="drive-button reverse" data-control="reverse"&gt;↓&lt;small&gt;REVERSE&lt;/small&gt;&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button class="drive-button brake" data-control="brake"&gt;■&lt;small&gt;BRAKE&lt;/small&gt;&lt;/button&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="tip-box"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span&gt;✦&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;&lt;strong&gt;Parking tip:&lt;/strong&gt; Slow down before turning. Align your vehicle with the yellow parking bay and come to a complete stop.&lt;/p&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;footer class="footer"&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;span&gt;PARKR © 2026&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">      </span>&lt;span&gt;BUILT FOR PRECISION DRIVING&lt;/span&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</span></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</span></p>
-<p class="p1"><span class="s1"></span><br></p>
-<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script src="game.js"&gt;&lt;/script&gt;</span></p>
-<p class="p2"><span class="s1">&lt;/body&gt;</span></p>
-<p class="p2"><span class="s1">&lt;/html&gt;</span></p>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="PARKR home"><span class="brand-mark">P</span><span>PARKR<span class="accent">.</span></span></a>
+      <span class="online"><i></i> GAME READY</span>
+    </header>
+
+    <section class="intro">
+      <div><p class="eyebrow">DRIVING EXPERIENCE / 001</p><h1>Precision <span>Parking.</span></h1><p class="subtitle">A little patience. A perfect park. Beat every level.</p></div>
+      <div class="level-box"><span>LEVEL</span><strong id="level">01</strong></div>
+    </section>
+
+    <section class="stats" aria-label="Game statistics">
+      <div class="stat"><span>TIME</span><strong id="timer">00:00</strong></div>
+      <div class="stat"><span>SCORE</span><strong id="score">1000</strong></div>
+      <div class="stat"><span>HITS</span><strong id="hits">00</strong></div>
+      <div class="stat"><span>GEAR</span><strong id="gear">P</strong></div>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-toolbar"><span>◉ &nbsp; CITY PARKING LOT</span><span class="objective"><i></i> PARK INSIDE THE LIME BAY</span></div>
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="1000" height="650" aria-label="Top-down car parking game"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-card">
+            <div class="overlay-icon" id="overlayIcon">🚘</div>
+            <p class="eyebrow">WELCOME TO PARKR</p>
+            <h2 id="overlayTitle">Ready to park?</h2>
+            <p id="overlayText">Drive carefully, avoid the obstacles and stop neatly inside the highlighted parking bay.</p>
+            <button class="primary-btn" id="overlayButton">START ENGINE <span>→</span></button>
+            <small>WASD / ARROW KEYS TO DRIVE · SPACE TO BRAKE</small>
+          </div>
+        </div>
+      </div>
+      <div class="legend"><span><i class="lime"></i> TARGET BAY</span><span><i class="white"></i> PARKING LINES</span><span><i class="orange"></i> OBSTACLES</span></div>
+    </section>
+
+    <section class="controls-section">
+      <div class="controls-heading"><div><p class="eyebrow">TAKE CONTROL</p><h2>Vehicle controls</h2><p>Use your keyboard or the on-screen controls.</p></div><button class="reset-btn" id="resetButton">↻ &nbsp; RESTART</button></div>
+      <div class="controls-row">
+        <div class="keyboard"><div class="key-row"><kbd>W</kbd></div><div class="key-row"><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div><small>KEYBOARD CONTROLS</small></div>
+        <div class="touch-controls" aria-label="Touch driving controls">
+          <button data-control="left" aria-label="Steer left">←</button>
+          <button data-control="forward" aria-label="Accelerate">↑</button>
+          <button data-control="right" aria-label="Steer right">→</button>
+          <button data-control="reverse" class="small-control">↓<small>REVERSE</small></button>
+          <button data-control="brake" class="small-control">■<small>BRAKE</small></button>
+        </div>
+      </div>
+      <p class="tip"><span>✦</span><span><strong>Parking tip:</strong> Slow down before turning. Line up with the highlighted bay and come to a complete stop.</span></p>
+    </section>
+    <footer><span>PARKR © 2026</span><span>BUILT FOR PRECISION DRIVING</span></footer>
+  </main>
 </body>
 </html>
